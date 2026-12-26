@@ -7,12 +7,17 @@
 <meta name="description" content="How I designed Wayfinder, a mobile-first way to find a course abroad, from empathy map to working prototype.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="root.css?v=39">
-<link rel="stylesheet" href="landing.css?v=39">
-<link rel="stylesheet" href="case.css?v=39">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;900&display=swap">
+<link rel="stylesheet" href="root.css?v=40">
+<link rel="stylesheet" href="landing.css?v=40">
+<link rel="stylesheet" href="nav.css?v=40">
+<link rel="stylesheet" href="case.css?v=40">
+<script>try { if (localStorage.getItem('wayfinder-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
 </head>
-<body class="case">
+<body class="case" data-base="https://mariamparvez.github.io/wayfinder/">
+<header id="nav"></header>
+<script src="data.js?v=40"></script>
+<script src="nav.js?v=40"></script>
 <main>
 <header class="cover">
   <div class="wrap">
@@ -137,6 +142,9 @@
 </main>
 <footer class="end"><div class="wrap"><h2>Go and find your seat.</h2><div class="cta"><a class="btn sun" href="https://mariamparvez.github.io/wayfinder/">See the landing page</a><a class="btn glass" href="https://mariamparvez.github.io/wayfinder/finder.html">Try the prototype</a></div><p class="fine">Designed by <a href="http://mariamparvez.in">Mariam Parvez</a>. A concept, not an official LeapScholar product. Courses, fees and seats are sample data.</p></div></footer>
 <script>
+/* The film for the top of the page. Put the file in case/ and its name here, and it takes the place of the phones. */
+const FILM = '';
+if (FILM) document.querySelector('.trio').outerHTML = `<video class="film" src="${FILM}" controls playsinline preload="metadata" aria-label="How I designed Wayfinder, a short film"></video>`;
 /* The phones show the real prototype, not pictures of it. Each one loads when you reach it. */
 { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); e.target.src = 'https://mariamparvez.github.io/wayfinder/finder.html?demo=' + e.target.dataset.s; } }), { rootMargin: '600px' });
   document.querySelectorAll('iframe').forEach((f) => io.observe(f));
