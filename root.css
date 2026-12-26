@@ -1,0 +1,96 @@
+/* Wayfinder design system. This is the root file: every colour, size, corner and shadow is defined here once.
+   No other file contains a colour code. */
+:root{
+  color-scheme:light;
+
+  /* Colours */
+  --color-ink:#0A1F4D;          /* primary: text, main buttons, chosen step */
+  --color-yellow:#FFD43B;       /* accent */
+  --color-yellow-pale:#FFF4CC;
+  --color-blue:#1F57D6;         /* links, chosen places on the map */
+  --color-blue-soft:#8FB4FF;
+  --color-blue-sky:#D6E6FF;
+  --color-blue-cloud:#F4F8FF;   /* page background */
+  --color-line:#C5D6F2;         /* borders */
+  --color-grey:#566581;         /* secondary text */
+  --color-white:#FFFFFF;
+  --color-red:#C22E24;          /* seats left, errors */
+
+  --color-night:#071634;        /* dark mode: page */
+  --color-night-2:#0E2558;      /* dark mode: every second section, cards */
+  --color-ink-light:#1A3570;    /* on dark: raised surfaces */
+  --color-night-line:#2C4684;   /* dark mode: borders */
+  --color-night-grey:#B4C4E6;   /* dark mode: secondary text */
+
+  /* What the colours are used for on the landing page. Dark mode only swaps these. */
+  --surface:var(--color-white);
+  --surface-2:var(--color-blue-cloud);
+  --surface-3:var(--color-blue-sky);
+  --field:var(--color-white);
+  --text:var(--color-ink);
+  --text-soft:var(--color-grey);
+  --edge:var(--color-line);
+  --cta:var(--color-ink);
+  --on-cta:var(--color-white);
+  --focus:var(--color-blue);
+  --solid:var(--color-ink);      /* dark blocks with white text: chosen step, tiles */
+  --link:var(--color-blue);
+  --alert:var(--color-red);
+
+  /* The finder's map */
+  --map-sea:var(--color-blue-sky);
+  --map-land:var(--color-blue-cloud);
+  --map-open:var(--color-white);
+  --map-edge:var(--color-blue-soft);
+  --map-chosen:var(--color-blue);
+
+  /* Spacing, 8 pixel grid */
+  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s7:56px;
+
+  /* Ratings, best to worst */
+  --color-rating-5:#0B6B3A;
+  --color-rating-4:#2A7F4A;
+  --color-rating-3:var(--color-yellow);
+  --color-rating-2:#F7A046;
+  --color-rating-1:var(--color-red);
+
+  /* Shadows and the dark layer behind pop-ups, all made from ink */
+  --shadow-s:0 2px 8px color-mix(in srgb,var(--color-ink) 18%,transparent);
+  --shadow-m:0 8px 28px color-mix(in srgb,var(--color-ink) 26%,transparent);
+  --shadow-l:0 14px 34px -14px color-mix(in srgb,var(--color-ink) 50%,transparent);
+  --shadow-chat:0 0 0 3px var(--color-white),0 6px 14px color-mix(in srgb,var(--color-ink) 40%,transparent),0 18px 40px 4px color-mix(in srgb,var(--color-ink) 50%,transparent);
+  --scrim:color-mix(in srgb,var(--color-ink) 66%,transparent);
+
+  /* Type */
+  --font:'Be Vietnam Pro',system-ui,sans-serif;
+  --fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px;--fs-xl:17px;--fs-2xl:20px;--fs-3xl:26px;
+  --fs-4xl:clamp(26px,3vw,36px);
+  --fs-5xl:clamp(36px,5.4vw,64px);--fs-num:40px;--fs-6xl:clamp(48px,11vw,152px);
+  --fs-input:16px;              /* phones zoom in on anything smaller */
+
+  /* Corners */
+  --r-s:8px;--r-m:12px;--r-l:20px;--r-full:999px;
+
+  /* Motion */
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --surface:var(--color-night);
+  --surface-2:var(--color-night-2);
+  --surface-3:var(--color-ink);
+  --field:var(--color-night);
+  --text:var(--color-white);
+  --text-soft:var(--color-night-grey);
+  --edge:var(--color-night-line);
+  --cta:var(--color-yellow);
+  --on-cta:var(--color-ink);
+  --focus:var(--color-yellow);
+  --solid:var(--color-night-line);
+  --link:var(--color-blue-soft);
+  --alert:var(--color-rating-2);
+  --map-sea:var(--color-night);
+  --map-land:var(--color-night-2);
+  --map-open:var(--color-night-line);
+  --map-edge:var(--color-blue);
+}
