@@ -65,7 +65,7 @@
   --font:'Be Vietnam Pro',system-ui,sans-serif;
   --fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px;--fs-xl:17px;--fs-2xl:20px;--fs-3xl:26px;
   --fs-4xl:clamp(26px,3vw,36px);
-  --fs-5xl:clamp(36px,5.4vw,64px);--fs-num:40px;--fs-6xl:clamp(48px,11vw,152px);
+  --fs-5xl:clamp(36px,5.4vw,64px);--fs-num:40px;--fs-6xl:clamp(48px,11vw,152px);--fs-hero:clamp(56px,6vw,80px);
   --fs-input:16px;              /* phones zoom in on anything smaller */
 
   /* Corners */
